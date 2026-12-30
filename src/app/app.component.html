@@ -77,10 +77,17 @@
     .toolsMenu .e-contextmenu.e-menu-parent{
         width: auto!important;
     }
+    .db-main-title {
+        font-size: 20px;
+        color: white;
+        text-align: center;
+        padding-top: 5px;
+    }
 </style>
 <div class='diagrambuilder-container'>
   <div class='header navbar'>
       <div class="db-header-container">
+          <h1 class="db-main-title">Angular BPMN Editor</h1>
           <div class="db-diagram-name-container">
               <span id='diagramName' class="db-diagram-name" (click)='renameDiagram($event)'>Untitled Diagram</span>
               <input id='diagramEditable' type="text" class="db-diagram-name" (keydown)='diagramNameKeyDown($event)' (focusout)='diagramNameChange($event)'
